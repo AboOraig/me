@@ -1006,7 +1006,8 @@ main {
   scrollbar-color: var(--border) transparent;
 }
 
-.figure-strip img {
+.figure-strip img,
+.figure-strip video {
   flex: none;
   width: auto;
   min-width: 8rem;                      /* keeps an empty frame while a lazy image loads */
@@ -1016,6 +1017,12 @@ main {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   scroll-snap-align: start;
+}
+
+/* Video-specific behaviour */
+.figure-strip video {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
 }
 
 /* ---------- Bullets use the same line length as the paragraphs above them ---------- */
